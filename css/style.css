@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+body{
+    background-color: #181818;
+}
+.header{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1;
+    background: #181818;
+}
+.header__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__list{
+    display: flex;
+    gap: 40px;
+}
+.header__link{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
+.header__button{
+    width: 140px;
+    height: 52px;
+    background: none;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+/* ---------------------------hero-------------------- */
+.hero__container{
+    margin-top: 150px;
+    text-align: center;
+}
+.hero__title{
+  font-family: sans-serif;
+font-weight: 500;
+font-size: 80px;
+line-height: 88px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+width: 709px;
+margin-left: 250px;
+}
+.hero__text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+width: 582px;
+margin-left: 300px;
+margin-bottom: 80px;
+}
+.hero__button{
+    width: 178px;
+    height: 65px;
+    background: none;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    margin: 10px;
+    margin-bottom: 50px;
+}
+.hero__button:hover{
+    background: #4452FE;
+}
+.hero__img{
+    width: 100%;
+    margin-bottom: 100px;
+}
+/* -------------------------feature-------------------- */
+.feature{
+    margin-bottom: 150px;
+}
+.feature__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+text-align: center;
+color: #FFFFFF;
+margin-bottom: 20px;
+}
+.feature__text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+color: #FFFFFF;
+width: 582px;
+margin-bottom: 50px;
+margin-left: 300px;
+}
+.feature-box{
+    display: flex;
+    align-items: center;
+}
+.feature__box-img{
+    align-items: center;
+}
+.feature__box-title{
+    display: inline-block;
+    color: #FFFFFF;
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.1px;
+width: 150px;
+margin-left: 20px;
+}
+.feature__item{
+    width: 269px;
+    height: 196px;
+    margin-left: 30px;
+}
+.feature__box-text{
+    margin-top: 20px;
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
+/* ----------------------main---------------------------- */
+.main__container{
+    margin-bottom: 150px;
+}
+.main__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+text-align: center;
+margin-bottom: 20px;
+}
+.main__text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+color: #FFFFFF;
+width: 565px;
+margin-left: 310px;
+margin-bottom: 60px;
+}
+.main__list{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.main__item{
+background: #FFFFFF;
+width: 476px;
+height: 624px;
+text-align: center;
+}
+.main__list-title{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.1px;
+color: #000000;
+margin-bottom: 20px;
+padding-top: 70px;
+}
+.main__list-text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #8895AA;
+width: 270px;
+margin-left: 100px;
+margin-bottom: 80px;
+}
+.main__list-button{
+    width: 157px;
+    height: 52px;
+    border: 1px solid #000000;
+    color: #000000;
+    background: none;
+    margin-bottom: 50px;
+    border-radius: 2px;
+}
+.main__list-button:hover{
+    background: #4452FE;
+    color: #FFFFFF;
+}
+.main__list-img{
+    display: block;
+    margin-left: 35px;
+}
+/* -----------------------------------------gallery----------------------------- */
+.gallery__container{
+    margin-bottom: 150px;
+}
+.gallery__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+text-align: center;
+margin-bottom: 30px;
+}
+.gallery__text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+color: #FFFFFF;
+margin-bottom: 30px;
+width: 565px;
+margin-left: 290px;
+}
+.gallery__list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.gallery__item{
+    margin:10px;
+}
+/* -------------------partner------------------- */
+.partner__container{
+    margin-bottom: 150px;
+}
+.partner__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+margin-bottom: 30px;
+text-align: center;
+}
+.partner__text{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+color: #FFFFFF;
+width: 565px;
+margin-left: 300px;
+margin-bottom: 70px;
+}
+.partner__img{
+    display: block;
+    margin-left: 150px;
+    margin-bottom: 60px;
+}
+.partner__button{
+    width: 176px;
+    height: 52px;
+    border: 1px solid #FFFFFF;
+    background: none;
+    color: #FFFFFF;
+    margin-left: 500px;
+}
+.partner__button:hover{
+    background: #4452FE;
+}
+/* --------------------testmonials----------------- */
+.testmonials-container{
+    margin-bottom: 150px;
+}
+.testmonials__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+text-align: center;
+margin-bottom: 50px;
+}
+.testmonials__list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+.testmonials__item{
+    width: 300px;
+    height: 240px;
+    border: 2px solid #FFFFFF;
+    border-radius: 5px;
+    padding: 40px;
+}
+.testmonials__box{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.testmonials__list-title{
+    margin-left: 20px;
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
+.testmonials__list-text{
+    width: 320px;
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
+/* --------------------section------------------------ */
+.section__container{
+    margin-bottom: 150px;
+}
+.section__list{
+    width: 100%;
+    height: 370px;
+    background: #343434;
+    border-radius: 33px;
+    display: flex;
+    justify-content: space-between;
+}
+.section__title{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+width: 479px;
+margin-bottom: 40px;
+margin-left: 80px;
+margin-top: 70px;
+}
+.section__button{
+    width: 232px;
+    height: 52px;
+    border: 1px solid #FFFFFF;
+    background: none;
+    color: #FFFFFF;
+    border-radius: 5px;
+    margin-left: 80px;
+}
+.section__button:hover{
+    background: #4452FE;
+}
+/* -----------------------footer------------------------ */
+.footer__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer__list{
+    display: flex;
+    gap: 70px;
+}
+.footer__item{
+    display: flex;
+    flex-direction: column;
+    line-height: 30px;
+}
+.footer__link{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
+.footer__span{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.1px;
+color: #FFFFFF;
+margin-bottom: 20px;
+}
+.fa-location{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+margin-bottom: 20px;
+}
+.fa-phone{
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FFFFFF;
+}
